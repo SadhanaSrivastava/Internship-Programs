@@ -15,10 +15,11 @@ public class EmployeeManagement {
         while(flag)
         {
             System.out.println("press 1 to add the employee details ");
-            System.out.println("press 2 to update the employee details ");
-            System.out.println("press 3 to delete the employee details");
-            System.out.println("press 4 to display the employee details ");
-            System.out.println("press 5 to exit the system ");
+            System.out.println("press 2 to search employee details ");
+            System.out.println("press 3 to update the employee details ");
+            System.out.println("press 4 to delete the employee details");
+            System.out.println("press 5 to display the employee details ");
+            System.out.println("press 6 to exit the system ");
             int choice = sc.nextInt();
 
             switch (choice)
@@ -26,16 +27,19 @@ public class EmployeeManagement {
                 case 1 : em.addEmployee();
                     break ;
 
-                case 2 : em.updateEmployee();
+                case 2 : em.searchEmployee();
                     break ;
 
-                case 3 : em.deleteEmployee();
+                case 3 : em.updateEmployee();
                     break ;
 
-                case 4 : em.displayAllEmployees();
+                case 4 : em.deleteEmployee();
                     break ;
 
-                case 5 : flag = false ;
+                case 5 : em.displayAllEmployees();
+                    break ;
+
+                case 6 : flag = false ;
                     System.out.println("Thank You!!!");
                     break ;
 
