@@ -1,0 +1,2 @@
+101|java|practice dsa 10 programs|true
+102|javaScript |revision for mock|false
